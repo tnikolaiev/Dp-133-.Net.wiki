@@ -1,1 +1,1 @@
-Welcome to the Dp-133-.Net wiki!
+RAS is a management system for SoftServe IT Academy.
