@@ -5,7 +5,7 @@ Application designed in three main layers:
 	Also contains Angular application.
 Also solution contains **Infrastructure** project with some facilities that is not business logic. Like configuration DI for BLL services.
 
-![](https://drive.google.com/file/d/1BjZxmGsobyCjY_9rxfVF9ed0MaJeNXlw/view?usp=sharing)
+![](http://drive.google.com/uc?export=view&id=1BjZxmGsobyCjY_9rxfVF9ed0MaJeNXlw)
 
 The Web project uses BLL services to interact with data. BLL services returns and gets data as DTO objects. After web controller gets DTO it converts this DTO to ViewModel and returns it to response body.
 
