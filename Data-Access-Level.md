@@ -7,7 +7,9 @@ Class was generated from database. To do this, the MySQL database was converted 
 
 **DbSet <Entity>** -- represents single table for database.
 
-**Repository** -- Contains and encapsulates DbContext inside, provides methods and properties to manipulate data. `All`property is a link to appropriate `DbSet` as `IQueryable`. Services can apply Linq queries for `All` and it will be executed as SQL query to database.
+**Repository** -- encapsulates DbContext inside, provides methods and properties to manipulate data. `All`property is a link to appropriate `DbSet` as `IQueryable`. Services can apply Linq queries for `All` and it will be executed as SQL query to database.
+
+**UnitOfWork** -- contains all repositories, encapsulates DbContext and share it between all repositories. Constructor does not instantiates repositories. Each repository will be created on first access to it. Because each service has different instance of UnitOfWork and it probably will not use all repositories, so there is no need to create them immediately in constructor.
 
 
  
