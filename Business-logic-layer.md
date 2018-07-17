@@ -4,4 +4,4 @@ Business logic structured by Services. In root of `BLL` project Services interfa
 
 **Enum** -- `enum` represents data from small tables will not be changed. They serve to restrict to range some values in DTO contains in `Enums` namespace.
 
-**DTO** -- grouped data contains related information, in general it is a business entities, like Group or Student. DTO contain data in fields, with minimum nesting or complicated relations in data.
+**DTO** -- grouped data contains related information, in usually it is a business entities, like Group or Student. DTO contain data in fields, with minimum nesting or complicated relations in data.
