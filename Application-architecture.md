@@ -5,8 +5,14 @@ Application designed in three main layers:
 	Also contains Angular application.
 Also solution contains **Infrastructure** project with some facilities that is not business logic. Like configuration DI for BLL services.
 
-![](http://drive.google.com/uc?export=view&id=1BjZxmGsobyCjY_9rxfVF9ed0MaJeNXlw)
+![Simple structure image](http://drive.google.com/uc?export=view&id=1BjZxmGsobyCjY_9rxfVF9ed0MaJeNXlw)
+General structure.
+
 
 The Web project uses BLL services to interact with data. BLL services returns and gets data as DTO objects. After web controller gets DTO it converts this DTO to ViewModel and returns it to response body.
 
 BLL services gets data from DAL layer with Repositories. Data from DAL layer returns in Entities -- classes represents entry in database table. DAL interacts with database with Entity Framework Core with Pomelo.EntityFrameworkCore.MySql.
+
+![Detailed structure image](drive.google.com/uc?export=view&id=1QKcA-seWYHesjrSxcNaF286KAtq2-5_7)
+Detailed structure. Describes classes relations in project. For example used only one group Entity, group DTO and GroupInfo view model.
+
