@@ -9,4 +9,4 @@ Also solution contains **Infrastructure** project with some facilities that is n
 
 The Web project uses BLL services to interact with data. BLL services returns and gets data as DTO objects. After web controller gets DTO it converts this DTO to ViewModel and returns it to response body.
 
-BLL services gets data from DAL layer with Repositories. Data from DAL layer returns in Entities -- classes represents entry in database table.
+BLL services gets data from DAL layer with Repositories. Data from DAL layer returns in Entities -- classes represents entry in database table. DAL interacts with database with Entity Framework Core with **Pomelo.EntityFrameworkCore.MySql**.
