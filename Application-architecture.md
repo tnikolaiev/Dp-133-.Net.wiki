@@ -1,5 +1,3 @@
-RAS is a management system for SoftServe IT Academy.
-
 Application designed in three main layers:
 * **DAL** -- Data Access Layer. Provides access to database by Unit of Work and Repositories.
 * **BLL** -- Business Layer Logic. Contains all business logic in methods grouped in services.
