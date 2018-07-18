@@ -1,6 +1,6 @@
 Web layer provides access to data with Web API.
 
-**Controller** -- class that contains actions which will be available as HTTP requests handlers. Controller usually contains all needed services as fields which will be filled by constructor. Each controller instantiates on every request, constructor in controller gets services as arguments by dependecy injection. Controllers locates in `Controllers` namespace.
+**Controller** -- class contains actions which will be available as HTTP requests handlers. Controller usually contains all needed services as fields which will be filled by constructor. Each controller instantiates on every request, constructor in controller gets services as arguments by dependecy injection. Controllers locates in `Controllers` namespace.
 
 **ViewModel** -- class represents data which will be directly returned as HTTP Response Body. ViewModels contains inside `Models` namespace.
 
