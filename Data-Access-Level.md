@@ -11,5 +11,6 @@ Class was generated from database. To do this, the MySQL database was converted 
 
 **UnitOfWork** -- contains all repositories, encapsulates DbContext and share it between all repositories. Constructor does not instantiates repositories. Each repository will be created on first access to it. Because each service has different instance of UnitOfWork and it probably will not use all repositories, so there is no need to create them immediately in constructor.
 
+![Detailed structure image](https://raw.githubusercontent.com/tnikolaiev/Dp-133-.Net/master/Documentation/Images/DALClassDiagram.png)
 
- 
+Class Diagram. Describes relations between interfaces. Also contains implementation with only one repository, another repositories have same implementation.
